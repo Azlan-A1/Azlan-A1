@@ -17,29 +17,9 @@ Here are some ideas to get you started:
 
 
 
-<h3 align="center">"One Day, or Day One "</h3>
 
 
-<div align="center">
 
-<!-- Top: GitHub Streak -->
-<a href="https://git.io/streak-stats">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Azlan-A1&theme=onedark" />
-</a>
-
-<!-- Bottom: GitHub Stats & Languages Side-by-Side -->
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Azlan-A1&show_icons=true&theme=onedark&hide_rank=true&hide=stars" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azlan-A1&hide=ShaderLab,HLSL&layout=compact&theme=onedark" />
-    </td>
-  </tr>
-</table>
-
-</div>
 
 
 
