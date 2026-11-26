@@ -68,7 +68,7 @@ Hello, i'm Azlan
 ## Academic Background:
 
 
-**Data Science Undergraduate** \
+** CS Undergraduate** \
 [**Western University**](https://www.uwo.ca/index.html)  \
 Skills: `Agile Methodologies` `Requirements Engineering` `Software Architecture` `Professional Ethics`
 `Project Management` `Software Development` `Software Security` `Software Quality`
